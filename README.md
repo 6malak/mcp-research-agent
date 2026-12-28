@@ -111,16 +111,6 @@ Then run `python agent.py`. The agent will print each turn, each tool call, and 
 - **Over-researching** — the model sometimes keeps calling tools when it already has enough evidence; `max_turns` caps this.
 - **No persistence** — each run is stateless. No memory across tasks, no run log yet.
 
-## Roadmap
-
-- [ ] Multi-step comparison tasks (3+ chained calls)
-- [ ] CLI wrapper: `python agent.py "any task"`
-- [ ] Run logging to JSONL (task, tool calls, answer, elapsed)
-- [ ] JSON-aware result trimming (cut token usage on JSON endpoints)
-- [ ] Gemini free-tier fallback when Groq quota is exhausted
-
----
-
 ## Security notes
 
 - Never commit API keys. The code reads `os.environ["GROQ_API_KEY"]`; keep keys out of the repo.
